@@ -1,6 +1,6 @@
 namespace SupportTicketSystem.Domain.Enums;
 
-public enum UserRole { Customer = 1, SupportAgent, Admin }
+public enum UserRole { Customer = 1, SupportAgent, Admin, SuperAdmin }
 public enum TicketStatus { Open = 1, InProgress, Resolved, Closed }
 public enum TicketPriority { Low = 1, Medium, High }
 public enum CloseReason { Completed = 1, CancelledByCustomer }
