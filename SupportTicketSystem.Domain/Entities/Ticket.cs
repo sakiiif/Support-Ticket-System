@@ -13,7 +13,6 @@ public class Ticket : BaseEntity
     public TicketStatus Status { get; set; } = TicketStatus.Open;
     public TicketPriority Priority { get; set; } = TicketPriority.Medium;
     public CloseReason? CloseReason { get; set; }
-    public DateTime? UpdatedAt { get; set; }
     public DateTime? ResolvedAt { get; set; }
     public DateTime? ClosedAt { get; set; }
 
